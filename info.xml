@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<introduction>
+    <name>Kangpong Tektrakul</name>
+    <hobby>My hobby is watching Youtube</hobby>
+    <movie>
+        <title>My favorite movie is Obsession</title>
+        <link>https://www.youtube.com/watch?v=gMC8kkwbIQQ</link>
+    </movie>
+    <music>
+        <title>My favourite song is Night Dancer</title>
+        <link>https://www.youtube.com/watch?v=kagoEGKHZvU</link>
+    </music>
+</introduction>
